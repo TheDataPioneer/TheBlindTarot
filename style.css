@@ -25,11 +25,9 @@ h2 {
   color: white;
   border-bottom: 1px solid #777;
 }
-marquee {
-  color: #000;
-  background: #ddd;
-  font-weight: bold;
-  padding: 4px;
+.home-title {
+  text-align: center;
+  margin: 28px 0 22px 0;
 }
 .hero {
   display: block;
@@ -39,6 +37,11 @@ marquee {
   border: 2px solid #ddd;
 }
 .big { font-size: 20px; }
+.home-intro { text-align: center; }
+.home-actions {
+  text-align: center;
+  margin: 22px 0 16px 0;
+}
 .button {
   display: inline-block;
   margin: 8px;
@@ -60,6 +63,7 @@ marquee {
 .footer {
   color: #aaa;
   font-size: 13px;
+  text-align: center;
 }
 hr {
   border: 0;
