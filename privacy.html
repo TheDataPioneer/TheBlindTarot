@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-storage-key="theBlindTarot.records.v0r1p0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local-Data Privacy · The Blind Tarot</title>
+  <meta name="description" content="How the static Blind Tarot website stores records locally without accounts, analytics, or cloud synchronization.">
+  <meta name="theme-color" content="#0F211C">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://theblindtarot.com/privacy.html">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/site.js"></script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="ambient-stars" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="home.html" aria-label="The Blind Tarot home">
+        <img src="assets/images/mark.svg" alt="">
+        <span class="brand-wordmark"><strong>The Blind Tarot</strong><small>Draw · Live · Reveal · Reflect</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" data-nav-toggle>Menu</button>
+      <nav class="site-nav" id="site-navigation" aria-label="Primary" data-site-nav>
+        <ul>
+          <li><a href="method.html">Method</a></li>
+          <li><a href="cards.html">Card Index</a></li>
+          <li><a href="archive.html">Archive</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="nav-action" href="record.html">Record a Draw</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+<section class="page-masthead">
+  <div class="inner">
+    <div class="breadcrumbs"><a href="home.html">Field station</a> / Privacy</div>
+    <span class="eyebrow inverse">Reader control</span>
+    <h1>Local by Design</h1>
+    <p>No account, no analytics, and no server-side journal. Your browser holds the record unless you export it.</p>
+  </div>
+</section><div class="content-wrap narrow">
+  <article class="paper-panel paper-pad prose">
+    <h2>No account, no cloud archive, no analytics.</h2>
+    <p>This static build stores practice records in the browser’s <span class="mono">localStorage</span>. The site does not include analytics, advertising, remote fonts, trackers, third-party scripts, or a server-side account system.</p>
+    <h2>What local storage means</h2>
+    <ul><li>Records generally remain only in the current browser profile on the current device.</li><li>Private browsing, browser cleanup, storage limits, or device loss can erase them.</li><li>They do not automatically synchronize to another computer or phone.</li><li>Anyone with access to the same unlocked browser profile may be able to view them.</li></ul>
+    <h2>Reader controls</h2>
+    <p>The Archive page can export JSON or CSV, import a prior JSON export, or clear every local record. Exported files become the reader’s responsibility and may contain sensitive journal content.</p>
+    <h2>Record less, not more</h2>
+    <p>Legal names, exact locations, account identifiers, medical details, relationship secrets, and contact information are never required. Use initials, roles, broad descriptions, or deliberate omission.</p>
+    <div class="callout"><strong>Deployment note</strong>A future hosted application with authentication, synchronization, or server storage would require a separate privacy architecture and policy. This static release makes no promise about such a future system.</div>
+  </article>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h2>The Blind Tarot</h2>
+        <p>Experience first. Symbol second. Comparison third. A physical-first practice that preserves fit, non-fit, contradiction, and uncertainty.</p>
+      </section>
+      <section>
+        <h3>Practice</h3>
+        <ul>
+          <li><a href="record.html">Record without revealing</a></li>
+          <li><a href="reveal.html">Reveal a prior draw</a></li>
+          <li><a href="qr-system.html">QR and code system</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About the project</a></li>
+          <li><a href="privacy.html">Local-data privacy</a></li>
+          <li><a href="index.html">Return to the doorway</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-fine">© <span data-year></span> Joshua Psyche Burnard. Website code and project-owned assets are governed by their included notices. V0 R1 P0.</div>
+  </footer>
+</body>
+</html>

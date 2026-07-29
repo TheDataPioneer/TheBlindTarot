@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">The Blind Tarot threshold mark</title>
+  <desc id="desc">A crescent moon above a compass point inside a field guide diamond.</desc>
+  <path fill="#0F211C" d="M64 3 119 34v60l-55 31L9 94V34z"/>
+  <path fill="none" stroke="#C6A15B" stroke-width="3" d="M64 9 112 37v54l-48 28-48-28V37z"/>
+  <path fill="#D8C39B" d="M77 24a24 24 0 1 0 0 40A19 19 0 1 1 77 24Z"/>
+  <circle cx="64" cy="76" r="24" fill="none" stroke="#D8C39B" stroke-width="2"/>
+  <path fill="#C6A15B" d="m64 48 7 21 21 7-21 7-7 21-7-21-21-7 21-7z"/>
+  <circle cx="64" cy="76" r="5" fill="#0F211C" stroke="#D8C39B" stroke-width="2"/>
+</svg>

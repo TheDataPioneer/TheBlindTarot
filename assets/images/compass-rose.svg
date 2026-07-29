@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="t d">
+  <title id="t">Field compass</title><desc id="d">A brass compass rose with crescent center.</desc>
+  <g fill="none" stroke="#C6A15B" stroke-width="3">
+    <circle cx="160" cy="160" r="145"/><circle cx="160" cy="160" r="126" stroke-dasharray="3 9"/>
+    <circle cx="160" cy="160" r="76"/>
+  </g>
+  <g fill="#D8C39B" stroke="#0F211C" stroke-width="3">
+    <path d="m160 22 17 114-17 24-17-24z"/><path d="m298 160-114 17-24-17 24-17z"/>
+    <path d="m160 298-17-114 17-24 17 24z"/><path d="M22 160l114-17 24 17-24 17z"/>
+  </g>
+  <path fill="#C6A15B" d="m160 84 12 64 64 12-64 12-12 64-12-64-64-12 64-12z" opacity=".45"/>
+  <circle cx="160" cy="160" r="37" fill="#0F211C" stroke="#C6A15B" stroke-width="4"/>
+  <path fill="#D8C39B" d="M174 136a25 25 0 1 0 0 48 20 20 0 1 1 0-48Z"/>
+</svg>

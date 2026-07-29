@@ -1,0 +1,13 @@
+# Local operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local archives and editor files
+*.zip
+*.sha256
+*.tmp
+*.bak
+*~
+.vscode/
+.idea/

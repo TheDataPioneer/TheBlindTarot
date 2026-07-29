@@ -1,0 +1,4 @@
+The Blind Tarot Website
+V0 R1 P0
+2026-07-28
+Development release candidate

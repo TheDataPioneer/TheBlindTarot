@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>Blind Tarot QR safe decorative frame</title>
+  <desc>Transparent center and quiet-zone-safe decorative corners. Place behind, not over, a QR code.</desc>
+  <rect width="1000" height="1000" rx="85" fill="#F5F0E6"/>
+  <rect x="34" y="34" width="932" height="932" rx="62" fill="none" stroke="#0F211C" stroke-width="18"/>
+  <rect x="66" y="66" width="868" height="868" rx="42" fill="none" stroke="#C6A15B" stroke-width="8" stroke-dasharray="16 20"/>
+  <g fill="#0F211C" stroke="#C6A15B" stroke-width="7">
+    <path d="M92 92h166l-38 34 38 34H126v132l-34-38-34 38V126Z"/>
+    <path d="M908 92H742l38 34-38 34h132v132l34-38 34 38V126Z"/>
+    <path d="M92 908h166l-38-34 38-34H126V708l-34 38-34-38v166Z"/>
+    <path d="M908 908H742l38-34-38-34h132V708l34 38 34-38v166Z"/>
+  </g>
+  <g fill="#D8C39B">
+    <path d="m126 99 8 19 20 8-20 8-8 20-8-20-19-8 19-8z"/>
+    <path d="m874 99 8 19 20 8-20 8-8 20-8-20-19-8 19-8z"/>
+    <path d="m126 846 8 20 20 8-20 8-8 19-8-19-19-8 19-8z"/>
+    <path d="m874 846 8 20 20 8-20 8-8 19-8-19-19-8 19-8z"/>
+  </g>
+  <!-- Inner 700x700 square intentionally unobstructed for QR plus quiet zone. -->
+</svg>

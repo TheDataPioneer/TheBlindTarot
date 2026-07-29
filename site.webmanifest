@@ -1,0 +1,16 @@
+{
+  "name": "The Blind Tarot",
+  "short_name": "Blind Tarot",
+  "start_url": "/home.html",
+  "display": "standalone",
+  "background_color": "#0F211C",
+  "theme_color": "#0F211C",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

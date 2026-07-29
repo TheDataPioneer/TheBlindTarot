@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theblindtarot.com/sitemap.xml

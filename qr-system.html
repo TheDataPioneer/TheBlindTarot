@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-storage-key="theBlindTarot.records.v0r1p0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR and Code System · The Blind Tarot</title>
+  <meta name="description" content="Technical overview of the Blind Tarot four-character card map, legacy QR routes, and new record-first QR payloads.">
+  <meta name="theme-color" content="#0F211C">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://theblindtarot.com/qr-system.html">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/site.js"></script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="ambient-stars" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="home.html" aria-label="The Blind Tarot home">
+        <img src="assets/images/mark.svg" alt="">
+        <span class="brand-wordmark"><strong>The Blind Tarot</strong><small>Draw · Live · Reveal · Reflect</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" data-nav-toggle>Menu</button>
+      <nav class="site-nav" id="site-navigation" aria-label="Primary" data-site-nav>
+        <ul>
+          <li><a href="method.html">Method</a></li>
+          <li><a href="cards.html">Card Index</a></li>
+          <li><a href="archive.html">Archive</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="nav-action" href="record.html">Record a Draw</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+<section class="page-masthead">
+  <div class="inner">
+    <div class="breadcrumbs"><a href="home.html">Field station</a> / QR system</div>
+    <span class="eyebrow inverse">Technical field note</span>
+    <h1>Codes That Preserve the Delay</h1>
+    <p>Backward-compatible direct reveals for legacy cards, plus a new record-first path for the emerging design.</p>
+  </div>
+</section><div class="content-wrap">
+  <article class="paper-panel paper-pad prose">
+    <span class="field-label">Compatibility architecture</span>
+    <h2>Two QR pathways, one preserved card map.</h2>
+    <p>The original public system used one four-character code per card and a QR payload that opened the card’s direct reveal page. Those routes remain intact. The new prototype introduces a record-first payload that carries the same code into a page that does not reveal it.</p>
+    <div class="qr-comparison">
+      <section class="qr-mode"><span class="eyebrow">Legacy · direct reveal</span><h3>Existing printed cards</h3><div class="qr-sample"><img src="assets/qr/legacy/zg92.svg" alt="Sample legacy QR code for The Fool"></div><code>https://theblindtarot.com/cards/zg92.html</code><p>Preserved for backward compatibility. Scanning opens the named card immediately.</p></section>
+      <section class="qr-mode"><span class="eyebrow">New · record first</span><h3>Emerging card prototype</h3><div class="qr-sample"><img src="assets/qr/record/zg92.svg" alt="Sample record-first QR code carrying code ZG92"></div><code>https://theblindtarot.com/record.html?code=zg92</code><p>Prefills the code but does not load the card map or reveal the identity.</p></section>
+    </div>
+
+    <h2>Code convention</h2>
+    <table class="spec-table"><tbody>
+      <tr><td>Printed code</td><td>Uppercase for legibility, such as <span class="mono">ZG92</span>.</td></tr>
+      <tr><td>Stored and URL code</td><td>Lowercase, such as <span class="mono">zg92</span>.</td></tr>
+      <tr><td>Length</td><td>Exactly four alphanumeric characters in the preserved 78-card map.</td></tr>
+      <tr><td>Error correction</td><td>Level H in the generated release assets.</td></tr>
+      <tr><td>Quiet zone</td><td>Four modules minimum, unobstructed.</td></tr>
+      <tr><td>Color</td><td>Near-black ink on paper white; adequate contrast is preserved.</td></tr>
+      <tr><td>Decoration</td><td>Frames stay outside the QR and its quiet zone. No logo is placed over modules.</td></tr>
+    </tbody></table>
+
+    <h2>Package contents</h2>
+    <p>The source release includes SVG and PNG output for all 78 codes in both modes, a generic record-entry QR, a generic reveal-entry QR, the source mapping in JSON and CSV, and a quiet-zone-safe decorative frame overlay. The build and validation scripts can regenerate every asset deterministically.</p>
+    <div class="callout warning"><strong>Static-site concealment is behavioral, not cryptographic.</strong>The public card map must exist for direct reveal and compatibility. The record-first page avoids loading that map, but a determined user can still inspect public files. The practice depends on choosing not to reveal early.</div>
+  </article>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h2>The Blind Tarot</h2>
+        <p>Experience first. Symbol second. Comparison third. A physical-first practice that preserves fit, non-fit, contradiction, and uncertainty.</p>
+      </section>
+      <section>
+        <h3>Practice</h3>
+        <ul>
+          <li><a href="record.html">Record without revealing</a></li>
+          <li><a href="reveal.html">Reveal a prior draw</a></li>
+          <li><a href="qr-system.html">QR and code system</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About the project</a></li>
+          <li><a href="privacy.html">Local-data privacy</a></li>
+          <li><a href="index.html">Return to the doorway</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-fine">© <span data-year></span> Joshua Psyche Burnard. Website code and project-owned assets are governed by their included notices. V0 R1 P0.</div>
+  </footer>
+</body>
+</html>

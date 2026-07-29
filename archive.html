@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-storage-key="theBlindTarot.records.v0r1p0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Archive · The Blind Tarot</title>
+  <meta name="description" content="View, export, import, and clear Blind Tarot records stored locally in this browser.">
+  <meta name="theme-color" content="#0F211C">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://theblindtarot.com/archive.html">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/site.js"></script>
+<script defer src="assets/js/archive.js"></script></head>
+<body class="">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="ambient-stars" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="home.html" aria-label="The Blind Tarot home">
+        <img src="assets/images/mark.svg" alt="">
+        <span class="brand-wordmark"><strong>The Blind Tarot</strong><small>Draw · Live · Reveal · Reflect</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" data-nav-toggle>Menu</button>
+      <nav class="site-nav" id="site-navigation" aria-label="Primary" data-site-nav>
+        <ul>
+          <li><a href="method.html">Method</a></li>
+          <li><a href="cards.html">Card Index</a></li>
+          <li><a href="archive.html" aria-current="page">Archive</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="nav-action" href="record.html">Record a Draw</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+<section class="page-masthead">
+  <div class="inner">
+    <div class="breadcrumbs"><a href="home.html">Field station</a> / Archive</div>
+    <span class="eyebrow inverse">Local field ledger</span>
+    <h1>Your Local Record</h1>
+    <p>A private browser-local ledger of draws, delays, reveals, and comparisons—under your control.</p>
+  </div>
+</section><div class="content-wrap">
+  <section class="paper-panel paper-pad">
+    <div class="archive-toolbar">
+      <strong data-archive-count>0 local records</strong>
+      <input id="archive-filter" aria-label="Filter archive" placeholder="Filter by code, date, card, status, or tag">
+      <button id="export-json" class="button small" type="button">Export JSON</button>
+      <button id="export-csv" class="button small" type="button">Export CSV</button>
+      <label class="button small paper" for="archive-import">Import JSON</label><input id="archive-import" type="file" accept="application/json,.json" hidden>
+      <button id="clear-archive" class="button small danger" type="button">Clear local archive</button>
+    </div>
+    <div class="archive-table-wrap">
+      <table>
+        <thead><tr><th>Code / status</th><th>Draw / due</th><th>Identity</th><th>Comparison</th><th>Action</th></tr></thead>
+        <tbody id="archive-body"></tbody>
+      </table>
+      <div id="archive-empty" class="empty-state"><h2>No local records yet.</h2><p>Begin with a physical draw, then preserve its code without revealing it.</p><a class="button" href="record.html">Record a blind draw</a></div>
+    </div>
+    <div id="archive-message" class="form-message" aria-live="polite"></div>
+  </section>
+  <div class="callout"><strong>Local means local to this browser profile.</strong>Records do not automatically follow you to another device, private window, browser, or cleared storage. Export regularly if the archive matters to you.</div>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h2>The Blind Tarot</h2>
+        <p>Experience first. Symbol second. Comparison third. A physical-first practice that preserves fit, non-fit, contradiction, and uncertainty.</p>
+      </section>
+      <section>
+        <h3>Practice</h3>
+        <ul>
+          <li><a href="record.html">Record without revealing</a></li>
+          <li><a href="reveal.html">Reveal a prior draw</a></li>
+          <li><a href="qr-system.html">QR and code system</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About the project</a></li>
+          <li><a href="privacy.html">Local-data privacy</a></li>
+          <li><a href="index.html">Return to the doorway</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-fine">© <span data-year></span> Joshua Psyche Burnard. Website code and project-owned assets are governed by their included notices. V0 R1 P0.</div>
+  </footer>
+</body>
+</html>

@@ -3,30 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Blind Tarot</title>
-  <link rel="stylesheet" href="style.css">
+  <title>The Blind Tarot · Enter</title>
+  <meta name="description" content="Enter The Blind Tarot: draw, live, reveal, and reflect.">
+  <meta name="theme-color" content="#030A08">
+  <link rel="canonical" href="https://theblindtarot.com/">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/doorway.js"></script>
 </head>
-<body>
-  <center>
-    <table class="page home-page" cellpadding="12" cellspacing="0">
-      <tr><td>
-        <h1 class="home-title">★ THE BLIND TAROT ★</h1>
-
-        <p><img class="hero" src="assets/the-blind-tarot.png" alt="The Blind Tarot card art"></p>
-
-        <hr>
-
-        <p class="big home-intro">Welcome to <b>The Blind Tarot</b>, a simple reflective tarot system for daily card draws.</p>
-
-        <p class="home-actions">
-          <a class="button" href="about.html">About The System</a>
-          <a class="button" href="cards.html">Card Index</a>
-        </p>
-
-        <hr>
-        <p class="footer">Best viewed with curiosity. © The Blind Tarot</p>
-      </td></tr>
-    </table>
-  </center>
+<body class="doorway-page">
+  <a class="skip-link" href="home.html">Skip the doorway</a>
+  <div class="doorway-topline"><span>Field Station · Threshold 01</span><a href="home.html">Enter without animation</a></div>
+  <main class="doorway-shell" aria-labelledby="door-title">
+    <div class="door-stage">
+      <div class="portal-glow" aria-hidden="true"><div class="portal-message"><strong>The trail continues</strong><span>Experience first · symbol second</span></div></div>
+      <div class="door-frame" aria-hidden="true"></div>
+      <button class="door" type="button" data-door aria-label="Open the doorway and enter The Blind Tarot">
+        <span class="door-face">
+          <img src="assets/images/mark.svg" alt="">
+          <h1 id="door-title">The Blind Tarot</h1>
+          <p>Draw · Live · Reveal · Reflect</p>
+        </span>
+        <span class="door-instruction">Open the field door</span>
+      </button>
+    </div>
+  </main>
+  <noscript><a class="button paper nojs-entry" href="home.html">Enter the site</a></noscript>
 </body>
 </html>

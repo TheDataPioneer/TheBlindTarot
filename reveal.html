@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" data-storage-key="theBlindTarot.records.v0r1p0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reveal a Prior Draw · The Blind Tarot</title>
+  <meta name="description" content="Reveal a preserved Blind Tarot card only after the lived account exists, then compare without forcing.">
+  <meta name="theme-color" content="#0F211C">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://theblindtarot.com/reveal.html">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/site.js"></script>
+<script defer src="assets/js/reveal.js"></script></head>
+<body class="">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="ambient-stars" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="home.html" aria-label="The Blind Tarot home">
+        <img src="assets/images/mark.svg" alt="">
+        <span class="brand-wordmark"><strong>The Blind Tarot</strong><small>Draw · Live · Reveal · Reflect</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" data-nav-toggle>Menu</button>
+      <nav class="site-nav" id="site-navigation" aria-label="Primary" data-site-nav>
+        <ul>
+          <li><a href="method.html">Method</a></li>
+          <li><a href="cards.html">Card Index</a></li>
+          <li><a href="archive.html">Archive</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="nav-action" href="record.html">Record a Draw</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+<section class="page-masthead">
+  <div class="inner">
+    <div class="breadcrumbs"><a href="home.html">Field station</a> / Reveal</div>
+    <span class="eyebrow inverse">Field instrument 02</span>
+    <h1>Return, Reveal, Compare</h1>
+    <p>Name the card and orientation first. Consult a source second. Preserve fit, non-fit, tension, and uncertainty.</p>
+  </div>
+</section><div class="content-wrap narrow">
+  <form id="reveal-form" class="paper-panel field-card" novalidate>
+    <section class="form-section">
+      <div class="form-section-head"><span class="step">01</span><h2>Return to a preserved draw</h2></div>
+      <div class="field-grid">
+        <div class="field full"><label for="record-id">Waiting local record</label><select id="record-id" name="recordId"><option value="">No saved record / enter code manually</option></select></div>
+        <div class="field"><label for="reveal-code">Four-character code</label><input class="code-input" id="reveal-code" name="code" maxlength="4" autocomplete="off" required></div>
+        <div class="field"><span class="legend-label">Pre-reveal condition</span><div class="checkbox-row"><input id="pre-reveal-confirmed" name="preRevealConfirmed" type="checkbox"><label for="pre-reveal-confirmed">The lived account was completed before this reveal.</label></div></div>
+      </div>
+      <div class="form-actions"><button id="reveal-button" class="button" type="button" disabled>Reveal the card</button></div>
+      <div id="reveal-result" class="reveal-result" aria-live="polite"><div class="card-name" data-result-name></div><div class="card-meta" data-result-meta></div></div>
+    </section>
+
+    <section id="compare-section" class="form-section" hidden>
+      <div class="form-section-head"><span class="step">02</span><h2>Name, source, and compare</h2></div>
+      <div class="field-grid">
+        <div class="field"><label for="orientation">Orientation</label><select id="orientation" name="orientation" required><option value="">Choose after viewing the physical card</option><option>Upright</option><option>Reversed</option><option>Orientation not used</option><option>Uncertain</option></select></div>
+        <div class="field"><label for="interpretation-source">Interpretation source</label><input id="interpretation-source" name="interpretationSource" placeholder="Deck guidebook, author, or named source"></div>
+        <div class="field full"><label for="fit-status">Relationship to the pre-reveal account</label><select id="fit-status" name="fitStatus" required><option value="">Choose one without forcing</option><option>Clear resonance</option><option>Partial resonance</option><option>No clear fit</option><option>Contradiction or tension</option><option>Uncertain</option></select></div>
+        <div class="field full"><label for="comparison-notes">Comparison notes</label><textarea id="comparison-notes" name="comparisonNotes" placeholder="What was already present in the pre-reveal account? What did the symbol add? What resisted interpretation? What remains uncertain?"></textarea></div>
+      </div>
+      <div class="form-actions"><button id="save-comparison" class="button" type="button">Save comparison locally</button><a class="button secondary" style="color:var(--forest);border-color:var(--forest)" href="archive.html">Open archive</a></div>
+    </section>
+    <div id="reveal-message" class="form-message" aria-live="polite"></div>
+  </form>
+  <div class="callout warning"><strong>Legacy route note</strong>Existing card QR codes that point directly to <span class="mono">/cards/&lt;code&gt;.html</span> reveal immediately. New record-first QR assets instead point here through the record workflow.</div>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h2>The Blind Tarot</h2>
+        <p>Experience first. Symbol second. Comparison third. A physical-first practice that preserves fit, non-fit, contradiction, and uncertainty.</p>
+      </section>
+      <section>
+        <h3>Practice</h3>
+        <ul>
+          <li><a href="record.html">Record without revealing</a></li>
+          <li><a href="reveal.html">Reveal a prior draw</a></li>
+          <li><a href="qr-system.html">QR and code system</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About the project</a></li>
+          <li><a href="privacy.html">Local-data privacy</a></li>
+          <li><a href="index.html">Return to the doorway</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-fine">© <span data-year></span> Joshua Psyche Burnard. Website code and project-owned assets are governed by their included notices. V0 R1 P0.</div>
+  </footer>
+</body>
+</html>

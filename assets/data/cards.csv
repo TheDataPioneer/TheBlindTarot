@@ -1,0 +1,79 @@
+sort,group,suit,rank,rank_label,name,code,code_upper
+0,Major Arcana,,0,0,The Fool,zg92,ZG92
+1,Major Arcana,,1,1,The Magician,4qm8,4QM8
+2,Major Arcana,,2,2,The High Priestess,g2j9,G2J9
+3,Major Arcana,,3,3,The Empress,7c6q,7C6Q
+4,Major Arcana,,4,4,The Emperor,47pz,47PZ
+5,Major Arcana,,5,5,The Hierophant,6ds9,6DS9
+6,Major Arcana,,6,6,The Lovers,54ky,54KY
+7,Major Arcana,,7,7,The Chariot,2h8z,2H8Z
+8,Major Arcana,,8,8,Strength,xr87,XR87
+9,Major Arcana,,9,9,The Hermit,y9b4,Y9B4
+10,Major Arcana,,10,10,Wheel of Fortune,dg47,DG47
+11,Major Arcana,,11,11,Justice,q3s7,Q3S7
+12,Major Arcana,,12,12,The Hanged Man,nb54,NB54
+13,Major Arcana,,13,13,Death,p35t,P35T
+14,Major Arcana,,14,14,Temperance,3b5c,3B5C
+15,Major Arcana,,15,15,The Devil,4q6m,4Q6M
+16,Major Arcana,,16,16,The Tower,7hf7,7HF7
+17,Major Arcana,,17,17,The Star,b96q,B96Q
+18,Major Arcana,,18,18,The Moon,87bl,87BL
+19,Major Arcana,,19,19,The Sun,m38g,M38G
+20,Major Arcana,,20,20,Judgement,ms53,MS53
+21,Major Arcana,,21,21,The World,5sw2,5SW2
+22,Cups,Cups,1,Ace,Ace of Cups,dm86,DM86
+23,Cups,Cups,2,Two,Two of Cups,f4h4,F4H4
+24,Cups,Cups,3,Three,Three of Cups,7f2d,7F2D
+25,Cups,Cups,4,Four,Four of Cups,mj98,MJ98
+26,Cups,Cups,5,Five,Five of Cups,pj86,PJ86
+27,Cups,Cups,6,Six,Six of Cups,5w5n,5W5N
+28,Cups,Cups,7,Seven,Seven of Cups,7yv6,7YV6
+29,Cups,Cups,8,Eight,Eight of Cups,b4s4,B4S4
+30,Cups,Cups,9,Nine,Nine of Cups,7mr3,7MR3
+31,Cups,Cups,10,Ten,Ten of Cups,3r3g,3R3G
+32,Cups,Cups,11,Page,Page of Cups,s47s,S47S
+33,Cups,Cups,12,Knight,Knight of Cups,3hd6,3HD6
+34,Cups,Cups,13,Queen,Queen of Cups,mv83,MV83
+35,Cups,Cups,14,King,King of Cups,wh76,WH76
+36,Wands,Wands,1,Ace,Ace of Wands,7f6r,7F6R
+37,Wands,Wands,2,Two,Two of Wands,p9r7,P9R7
+38,Wands,Wands,3,Three,Three of Wands,4fm2,4FM2
+39,Wands,Wands,4,Four,Four of Wands,3w9w,3W9W
+40,Wands,Wands,5,Five,Five of Wands,9x5n,9X5N
+41,Wands,Wands,6,Six,Six of Wands,95hn,95HN
+42,Wands,Wands,7,Seven,Seven of Wands,l85d,L85D
+43,Wands,Wands,8,Eight,Eight of Wands,j3m2,J3M2
+44,Wands,Wands,9,Nine,Nine of Wands,w28h,W28H
+45,Wands,Wands,10,Ten,Ten of Wands,4xw3,4XW3
+46,Wands,Wands,11,Page,Page of Wands,2pb6,2PB6
+47,Wands,Wands,12,Knight,Knight of Wands,ls65,LS65
+48,Wands,Wands,13,Queen,Queen of Wands,8h6h,8H6H
+49,Wands,Wands,14,King,King of Wands,v6s6,V6S6
+50,Swords,Swords,1,Ace,Ace of Swords,l6s8,L6S8
+51,Swords,Swords,2,Two,Two of Swords,r6q7,R6Q7
+52,Swords,Swords,3,Three,Three of Swords,2zp3,2ZP3
+53,Swords,Swords,4,Four,Four of Swords,k65g,K65G
+54,Swords,Swords,5,Five,Five of Swords,3kp5,3KP5
+55,Swords,Swords,6,Six,Six of Swords,9ms3,9MS3
+56,Swords,Swords,7,Seven,Seven of Swords,68bh,68BH
+57,Swords,Swords,8,Eight,Eight of Swords,3x9q,3X9Q
+58,Swords,Swords,9,Nine,Nine of Swords,w47f,W47F
+59,Swords,Swords,10,Ten,Ten of Swords,l86y,L86Y
+60,Swords,Swords,11,Page,Page of Swords,p4z6,P4Z6
+61,Swords,Swords,12,Knight,Knight of Swords,5hp7,5HP7
+62,Swords,Swords,13,Queen,Queen of Swords,3j6b,3J6B
+63,Swords,Swords,14,King,King of Swords,4kn5,4KN5
+64,Pentacles,Pentacles,1,Ace,Ace of Pentacles,2g7n,2G7N
+65,Pentacles,Pentacles,2,Two,Two of Pentacles,84pb,84PB
+66,Pentacles,Pentacles,3,Three,Three of Pentacles,8d6r,8D6R
+67,Pentacles,Pentacles,4,Four,Four of Pentacles,94mq,94MQ
+68,Pentacles,Pentacles,5,Five,Five of Pentacles,4c9v,4C9V
+69,Pentacles,Pentacles,6,Six,Six of Pentacles,84jx,84JX
+70,Pentacles,Pentacles,7,Seven,Seven of Pentacles,g75b,G75B
+71,Pentacles,Pentacles,8,Eight,Eight of Pentacles,98mj,98MJ
+72,Pentacles,Pentacles,9,Nine,Nine of Pentacles,lg27,LG27
+73,Pentacles,Pentacles,10,Ten,Ten of Pentacles,m2s7,M2S7
+74,Pentacles,Pentacles,11,Page,Page of Pentacles,q5t6,Q5T6
+75,Pentacles,Pentacles,12,Knight,Knight of Pentacles,74rd,74RD
+76,Pentacles,Pentacles,13,Queen,Queen of Pentacles,5bp6,5BP6
+77,Pentacles,Pentacles,14,King,King of Pentacles,b96b,B96B

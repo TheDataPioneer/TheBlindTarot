@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" data-storage-key="theBlindTarot.records.v0r1p0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Record a Blind Draw · The Blind Tarot</title>
+  <meta name="description" content="Record a four-character Blind Tarot code and lived account without revealing the card identity.">
+  <meta name="theme-color" content="#0F211C">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://theblindtarot.com/record.html">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/site.js"></script>
+<script defer src="assets/js/record.js"></script></head>
+<body class="">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="ambient-stars" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="home.html" aria-label="The Blind Tarot home">
+        <img src="assets/images/mark.svg" alt="">
+        <span class="brand-wordmark"><strong>The Blind Tarot</strong><small>Draw · Live · Reveal · Reflect</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" data-nav-toggle>Menu</button>
+      <nav class="site-nav" id="site-navigation" aria-label="Primary" data-site-nav>
+        <ul>
+          <li><a href="method.html">Method</a></li>
+          <li><a href="cards.html">Card Index</a></li>
+          <li><a href="archive.html">Archive</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="nav-action" href="record.html" aria-current="page">Record a Draw</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+<section class="page-masthead">
+  <div class="inner">
+    <div class="breadcrumbs"><a href="home.html">Field station</a> / Record</div>
+    <span class="eyebrow inverse">Field instrument 01</span>
+    <h1>Record Without Revealing</h1>
+    <p>Preserve the draw, write the life that happened, and leave the symbol closed until the chosen return.</p>
+  </div>
+</section><div class="content-wrap">
+  <div class="form-layout">
+    <form id="blind-record-form" class="paper-panel field-card" novalidate>
+      <section class="form-section">
+        <div class="form-section-head"><span class="step">01</span><h2>Preserve the hidden draw</h2></div>
+        <div class="field-grid three">
+          <div class="field"><label for="draw-code">Four-character code</label><input class="code-input" id="draw-code" name="code" inputmode="text" autocomplete="off" maxlength="4" pattern="[A-Za-z0-9]{4}" required aria-describedby="code-hint"><span class="hint" id="code-hint">Enter the printed code. This page does not look up the card.</span></div>
+          <div class="field"><label for="draw-date">Date drawn</label><input id="draw-date" name="drawDate" type="date" required></div>
+          <div class="field"><label for="draw-time">Time drawn</label><input id="draw-time" name="drawTime" type="time"></div>
+          <div class="field"><label for="concealment-method">Concealment method</label><select id="concealment-method" name="concealmentMethod"><option value="Printed card code">Printed card code</option><option value="Opaque sleeve or envelope">Opaque sleeve or envelope</option><option value="Trusted helper">Trusted helper</option><option value="Photograph stored for later">Photograph stored for later</option><option value="Other private method">Other private method</option></select></div>
+          <div class="field"><label for="reveal-due">Reveal due</label><input id="reveal-due" name="revealDue" type="date"></div>
+          <div class="field"><span class="legend-label">Blind condition</span><div class="checkbox-row"><input id="blind-confirmed" name="blindConfirmed" type="checkbox" value="yes" required><label for="blind-confirmed">I did not view or interpret the card identity before this record.</label></div></div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <div class="form-section-head"><span class="step">02</span><h2>Record the day as lived</h2></div>
+        <div class="field-grid">
+          <div class="field full"><label for="lived-account">Pre-reveal lived account</label><textarea id="lived-account" name="livedAccount" placeholder="What actually happened? What stood out? What was felt, done, avoided, learned, or left unresolved? This can also remain blank until the end of the lived interval."></textarea><span class="hint">The saved text remains editable in your exported archive, but do not revise it to fit a later card.</span></div>
+          <fieldset class="field full" style="border:0;padding:0;margin:0"><legend class="legend-label">Domains present, if useful</legend><div class="radio-grid">
+<label class="radio-card"><input type="checkbox" name="domains" value="Work or craft"><span>Work or craft</span></label><label class="radio-card"><input type="checkbox" name="domains" value="Relationship"><span>Relationship</span></label><label class="radio-card"><input type="checkbox" name="domains" value="Health or body"><span>Health or body</span></label><label class="radio-card"><input type="checkbox" name="domains" value="Place or travel"><span>Place or travel</span></label><label class="radio-card"><input type="checkbox" name="domains" value="Creativity"><span>Creativity</span></label><label class="radio-card"><input type="checkbox" name="domains" value="Conflict"><span>Conflict</span></label><label class="radio-card"><input type="checkbox" name="domains" value="Rest"><span>Rest</span></label><label class="radio-card"><input type="checkbox" name="domains" value="Uncertainty"><span>Uncertainty</span></label>          </div></fieldset>
+          <div class="field full"><label for="tags">Private tags</label><input id="tags" name="tags" placeholder="Comma-separated, optional"><span class="hint">Use broad labels rather than sensitive names or identifying details.</span></div>
+        </div>
+      </section>
+
+      <div class="form-actions"><button class="button" type="submit">Save without revealing</button><a class="button secondary" style="color:var(--forest);border-color:var(--forest)" href="home.html">Return to life</a><a class="button small" data-reveal-link hidden href="reveal.html">Continue to reveal</a></div>
+      <div id="record-message" class="form-message" tabindex="-1" aria-live="polite"></div>
+    </form>
+
+    <aside class="dark-panel field-manual">
+      <span class="eyebrow inverse">Instrument note</span><h2>This page cannot draw a card.</h2>
+      <dl>
+        <dt>Identity</dt><dd>The code is stored exactly as a private reference. No card map is loaded on this page.</dd>
+        <dt>Storage</dt><dd>Your record stays in this browser’s local storage until you export it or clear it.</dd>
+        <dt>Security limit</dt><dd>A public static mapping is not cryptographic concealment. The method depends on deliberate non-reveal.</dd>
+        <dt>Next step</dt><dd>Close the site. Live. Return only after the account exists and your chosen delay has passed.</dd>
+      </dl>
+    </aside>
+  </div>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h2>The Blind Tarot</h2>
+        <p>Experience first. Symbol second. Comparison third. A physical-first practice that preserves fit, non-fit, contradiction, and uncertainty.</p>
+      </section>
+      <section>
+        <h3>Practice</h3>
+        <ul>
+          <li><a href="record.html">Record without revealing</a></li>
+          <li><a href="reveal.html">Reveal a prior draw</a></li>
+          <li><a href="qr-system.html">QR and code system</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About the project</a></li>
+          <li><a href="privacy.html">Local-data privacy</a></li>
+          <li><a href="index.html">Return to the doorway</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-fine">© <span data-year></span> Joshua Psyche Burnard. Website code and project-owned assets are governed by their included notices. V0 R1 P0.</div>
+  </footer>
+</body>
+</html>
